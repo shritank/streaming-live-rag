@@ -304,6 +304,14 @@ speaker finishes, so the final search runs after speech. Engine post-speech on 1
 p99 181 ms, against p99 1.4 ms for text; Whisper's own final decode adds a median 149 ms. Separate text and speech latency
 tables: `final_report.docx` section 0.4; what was tried and rejected: section 0.9.
 
+
+### Session-Aware Refinement
+
+The system maintains conversational context across streaming turns, allowing follow-up queries to refine or build on previous requests.
+
+Instead of treating every incoming utterance as an isolated query, the session state is used to preserve relevant context and support iterative refinement while maintaining grounded retrieval and citation lineage.
+
+
 ## Repository layout (code)
 
 The annotated tree above is the folder map. Package internals:
